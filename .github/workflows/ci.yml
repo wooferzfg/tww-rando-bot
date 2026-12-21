@@ -54,7 +54,8 @@ jobs:
               cd tww-rando-bot
               docker compose down --remove-orphans || true
               docker system prune -af || true
-              git pull
+              git pull --no-recurse-submodules
+              git submodule sync --recursive
               git submodule update --init --recursive
               cd ..
             else

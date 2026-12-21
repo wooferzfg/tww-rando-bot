@@ -67,12 +67,16 @@ DEV_DOWNLOAD = "https://github.com/tanjo3/wwrando/releases/tag/dev_tanjo3.1.10.7
 DEV_TRACKER = "https://wooferzfg.me/tww-rando-tracker/wwrando-dev-tanjo3"
 S9_TOURNAMENT_TRACKER = "https://wooferzfg.me/tww-rando-tracker/s9-tournament"
 
-RS_VERSION = "RS1.4.0-dev3"
-RS_DOWNLOAD = "https://github.com/Aelire/wwrando/releases/tag/RS1.4.0-dev3"
-RS_TRACKER = "https://jaysc.github.io/tww-rando-tracker-rs/"
-RS_DEFAULT = ["random-settings"]
+RS_VERSION = "RS2.0.3_974c366"
+RS_DOWNLOAD = "https://github.com/sizival/wwrando/releases/tag/rs-dev-build-RS2.0.3_974c366"
+RS_TRACKER = "https://sizival.github.io/tww-rando-tracker/rs-wwrando-dev-tanjo3/"
+RS_DEFAULT = ["default-progression"]
 RS_PERMALINKS = OrderedDict([
-    ("random-settings", "UlMxLjQuMC1kZXYzAEEAgQU="),
+    ("default-progression", "eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmRgfP2gcf8cQ7uDhnWuH+SdGP78lv+hnsDA0HBq6n/hf8FiP+o5GBQYNv7/Vz/vRkr9jpd1af/+P/9X9u+/IBcDCBwwYGBmVNswq76BQY2hgekBw4f//AAs6zFv"),
+    ("default-both",        "eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmRgff2gcf8cQ7uDhnWuH+SdGP78lv+hnsDA0HBq6n/hf8FiP+o5GBQYNv7/Vz/vRkr9jpd1af/+P/9X9u+/IBcDCDhINDQyfPzxnxkALFAuzg=="),
+    ("pairings",            "eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmRgf/2gcf8cQ7uDhnWuH+SdGP78lv+hnsDA0HBq6n/hf8FiP+o5GBQYNv7/Vz/vRkr9jpd1af/+P/9X9u+/IBcDCDhINDQybG6++ke4ydCBgYOFQwAsLHCAhSGAQYbh339GAOr/M1Q="),
+    ("season-roulette",     "eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmTgBADJswtr"),
+    ("guest-ofc2000alex",   "eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmRgfv2gcf8cQ7uDhnWuH+SdGP78lv+hnsDA0HBq6n/hf8FiP+o5GBQYNv7/Vz/vRkr9jpd1af/+P/9X9u+/IBcDCBwwYGBmLPrPyDSDgYGrgfnAf3sAx8cwEw=="),
 ])
 
 BANNABLE_PRESETS = SPOILER_LOG_DEFAULT
