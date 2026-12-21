@@ -19,13 +19,13 @@ class RandomizerPath(enum.Enum):
 class ArgFormat(enum.Enum):
     V110 = "-noui -seed={seed_name} -permalink={permalink}"
     V111 = "--noui --dry --seed={seed_name} --permalink={permalink}"
-    RS14 = "--randobot --noui --dry --seed={seed_name} --permalink={permalink}"
+    RS201 = "--randobot --noui --dry --seed={seed_name} --permalink={permalink}"
 
 
 ARG_FORMAT_FOR_RANDOMIZER_PATH: Final[dict[RandomizerPath, ArgFormat]] = {
     RandomizerPath.WWRANDO: ArgFormat.V110,
     RandomizerPath.WWRANDO_DEV: ArgFormat.V111,
-    RandomizerPath.WWRANDO_RANDOM_SETTINGS: ArgFormat.RS14,
+    RandomizerPath.WWRANDO_RANDOM_SETTINGS: ArgFormat.RS201,
 }
 
 

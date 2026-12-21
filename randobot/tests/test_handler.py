@@ -542,34 +542,34 @@ class TestHandler(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(mock_send_message.call_count, 4)
         mock_send_message.assert_has_calls([
             call("Rolling seed..."),
-            call("Permalink: PERMA_UlMxLjQuMC1kZXYzAEEAgQU="),
+            call("Permalink: PERMA_eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmRgfP2gcf8cQ7uDhnWuH+SdGP78lv+hnsDA0HBq6n/hf8FiP+o5GBQYNv7/Vz/vRkr9jpd1af/+P/9X9u+/IBcDCBwwYGBmVNswq76BQY2hgekBw4f//AAs6zFv"),  # noqa: E501
             call("Seed Hash: SEED HASH"),
             call(
-                "Please note that this seed uses the Random Settings RS1.4.0-dev3 "
+                "Please note that this seed uses the Random Settings RS2.0.3_974c366 "
                 "build of the randomizer. "
-                "Download: https://github.com/Aelire/wwrando/releases/tag/RS1.4.0-dev3 "
-                "Tracker: https://jaysc.github.io/tww-rando-tracker-rs/"
+                "Download: https://github.com/sizival/wwrando/releases/tag/rs-dev-build-RS2.0.3_974c366 "
+                "Tracker: https://sizival.github.io/tww-rando-tracker/rs-wwrando-dev-tanjo3/"
             ),
 
         ])
 
         self.assertEqual(mock_set_raceinfo.call_count, 1)
         mock_set_raceinfo.assert_has_calls([
-            call("PERMA_UlMxLjQuMC1kZXYzAEEAgQU= | Seed Hash: SEED HASH", False, False),
+            call("PERMA_eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmRgfP2gcf8cQ7uDhnWuH+SdGP78lv+hnsDA0HBq6n/hf8FiP+o5GBQYNv7/Vz/vRkr9jpd1af/+P/9X9u+/IBcDCBwwYGBmVNswq76BQY2hgekBw4f//AAs6zFv | Seed Hash: SEED HASH", False, False),  # noqa: E501
         ])
 
         self.assertEqual(mock_generate_seed.call_count, 1)
         mock_generate_seed.assert_has_calls([
             call(
                 randomizer_path=RandomizerPath.WWRANDO_RANDOM_SETTINGS,
-                permalink="UlMxLjQuMC1kZXYzAEEAgQU=",
+                permalink="eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmRgfP2gcf8cQ7uDhnWuH+SdGP78lv+hnsDA0HBq6n/hf8FiP+o5GBQYNv7/Vz/vRkr9jpd1af/+P/9X9u+/IBcDCBwwYGBmVNswq76BQY2hgekBw4f//AAs6zFv",  # noqa: E501
                 prefix="test_user",
                 generate_spoiler_log=True,
             ),
         ])
 
-        self.assertEqual(state["example_permalink"], "UlMxLjQuMC1kZXYzAEEAgQU=")
-        self.assertEqual(state["permalink"], "PERMA_UlMxLjQuMC1kZXYzAEEAgQU=")
+        self.assertEqual(state["example_permalink"], "eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmRgfP2gcf8cQ7uDhnWuH+SdGP78lv+hnsDA0HBq6n/hf8FiP+o5GBQYNv7/Vz/vRkr9jpd1af/+P/9X9u+/IBcDCBwwYGBmVNswq76BQY2hgekBw4f//AAs6zFv")  # noqa: E501
+        self.assertEqual(state["permalink"], "PERMA_eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmRgfP2gcf8cQ7uDhnWuH+SdGP78lv+hnsDA0HBq6n/hf8FiP+o5GBQYNv7/Vz/vRkr9jpd1af/+P/9X9u+/IBcDCBwwYGBmVNswq76BQY2hgekBw4f//AAs6zFv")  # noqa: E501
         self.assertEqual(state["random_settings_spoiler_log_url"], "SPOILER_LOG_URL")
         self.assertEqual(state["random_settings_spoiler_log_unlocked"], False)
         self.assertEqual(state["seed_hash"], "SEED HASH")

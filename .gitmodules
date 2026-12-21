@@ -8,5 +8,5 @@
 	branch = dev-build-randobot
 [submodule "wwrando-random-settings"]
 	path = wwrando-random-settings
-	url = https://github.com/Aelire/wwrando.git
-	branch = randobot-support-keep-gclib
+	url = https://github.com/sizival/wwrando.git
+	branch = rs-dev-build-randobot
