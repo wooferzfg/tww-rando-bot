@@ -67,16 +67,16 @@ DEV_DOWNLOAD = "https://github.com/tanjo3/wwrando/releases/tag/dev_tanjo3.1.10.7
 DEV_TRACKER = "https://wooferzfg.me/tww-rando-tracker/wwrando-dev-tanjo3"
 S9_TOURNAMENT_TRACKER = "https://wooferzfg.me/tww-rando-tracker/s9-tournament"
 
-RS_VERSION = "RS2.0.3_974c366"
-RS_DOWNLOAD = "https://github.com/sizival/wwrando/releases/tag/rs-dev-build-RS2.0.3_974c366"
-RS_TRACKER = "https://sizival.github.io/tww-rando-tracker/rs-wwrando-dev-tanjo3/"
+RS_VERSION = "RS2.0.4_b18afec"
+RS_DOWNLOAD = "https://github.com/sizival/wwrando/releases/tag/rs-dev-build-RS2.0.4_b18afec"
+RS_TRACKER = "https://sizival.github.io/tww-rando-tracker/rs-dev-build/"
 RS_DEFAULT = ["default-progression"]
 RS_PERMALINKS = OrderedDict([
-    ("default-progression", "eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmRgfP2gcf8cQ7uDhnWuH+SdGP78lv+hnsDA0HBq6n/hf8FiP+o5GBQYNv7/Vz/vRkr9jpd1af/+P/9X9u+/IBcDCBwwYGBmVNswq76BQY2hgekBw4f//AAs6zFv"),  # noqa: E501
-    ("default-both",        "eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmRgff2gcf8cQ7uDhnWuH+SdGP78lv+hnsDA0HBq6n/hf8FiP+o5GBQYNv7/Vz/vRkr9jpd1af/+P/9X9u+/IBcDCDhINDQyfPzxnxkALFAuzg=="),  # noqa: E501
-    ("pairings",            "eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmRgf/2gcf8cQ7uDhnWuH+SdGP78lv+hnsDA0HBq6n/hf8FiP+o5GBQYNv7/Vz/vRkr9jpd1af/+P/9X9u+/IBcDCDhINDQybG6++ke4ydCBgYOFQwAsLHCAhSGAQYbh339GAOr/M1Q="),  # noqa: E501
-    ("season-roulette",     "eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmTgBADJswtr"),
-    ("guest-ofc2000alex",   "eJwLCjbSM9Azjrc0N0k2NjNjCMgvKM1JLHIsLi7NzcxLj8ovSmRgfv2gcf8cQ7uDhnWuH+SdGP78lv+hnsDA0HBq6n/hf8FiP+o5GBQYNv7/Vz/vRkr9jpd1af/+P/9X9u+/IBcDCBwwYGBmLPrPyDSDgYGrgfnAf3sAx8cwEw=="),  # noqa: E501
+    ("default-progression", "eJwLCjbSM9AziU8ytEhMS01mCAr2CU5NLM7PM2JgZKAMHDBgYGZsWDCTX+AUi4EngwyDEgAfcgwv"),  # noqa: E501
+    ("default-both",        "eJwLCjbSM9AziU8ytEhMS01mCAr2CU5NLM7PM2JgZaAMOEg0NDJYKgEAoUoJlg=="),  # noqa: E501
+    ("pairings",            "eJwLCjbSM9AziU8ytEhMS01mCAr2CU5NLM7PM2JgZ6AMOEg0NDJMYj37htFpJoMaZwOzwy9tAEZkDoA="),  # noqa: E501
+    ("season-roulette",     "eJwLCjbSM9AziU8ytEhMS01mCAr2CU5NLM7PM2LgBABx/Afm"),
+    ("guest-ofc2000alex",   "eJwLCjbSM9AziU8ytEhMS01mCAr2CU5NLM7PM2JgZqAMHDBgYGY89JthoQ/DZJYDjAp/RQEp0g4I"),  # noqa: E501
 ])
 
 BANNABLE_PRESETS = SPOILER_LOG_DEFAULT
