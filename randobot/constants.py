@@ -67,16 +67,16 @@ DEV_DOWNLOAD = "https://github.com/tanjo3/wwrando/releases/tag/dev_tanjo3.1.10.7
 DEV_TRACKER = "https://wooferzfg.me/tww-rando-tracker/wwrando-dev-tanjo3"
 S9_TOURNAMENT_TRACKER = "https://wooferzfg.me/tww-rando-tracker/s9-tournament"
 
-RS_VERSION = "RS2.0.4_b18afec"
-RS_DOWNLOAD = "https://github.com/sizival/wwrando/releases/tag/rs-dev-build-RS2.0.4_b18afec"
+RS_VERSION = "RS2.1.0_7661c18"
+RS_DOWNLOAD = "https://github.com/sizival/wwrando/releases/tag/rs-dev-build-RS2.1.0_7661c18"
 RS_TRACKER = "https://sizival.github.io/tww-rando-tracker/rs-dev-build/"
 RS_DEFAULT = ["default-progression"]
 RS_PERMALINKS = OrderedDict([
-    ("default-progression", "eJwLCjbSM9AziU8ytEhMS01mCAr2CU5NLM7PM2JgZKAMHDBgYGZsWDCTX+AUi4EngwyDEgAfcgwv"),  # noqa: E501
-    ("default-both",        "eJwLCjbSM9AziU8ytEhMS01mCAr2CU5NLM7PM2JgZaAMOEg0NDJYKgEAoUoJlg=="),  # noqa: E501
-    ("pairings",            "eJwLCjbSM9AziU8ytEhMS01mCAr2CU5NLM7PM2JgZ6AMOEg0NDJMYj37htFpJoMaZwOzwy9tAEZkDoA="),  # noqa: E501
-    ("season-roulette",     "eJwLCjbSM9AziU8ytEhMS01mCAr2CU5NLM7PM2LgBABx/Afm"),
-    ("guest-ofc2000alex",   "eJwLCjbSM9AziU8ytEhMS01mCAr2CU5NLM7PM2JgZqAMHDBgYGY89JthoQ/DZJYDjAp/RQEp0g4I"),  # noqa: E501
+    ("default-progression", "eJwLCjbSM9QziDc3MzNMNrRgCAr2CU5NLM7PM2JgZKAMHDBgYGZsWCAprzCFM2ESgwXDEXYA4TQMHw=="),  # noqa: E501
+    ("default-both",        "eJwLCjbSM9QziDc3MzNMNrRgCAr2CU5NLM7PM2JgZaAMOEg0NDIUHGEHAGw+Cbk="),  # noqa: E501
+    ("pairings",            "eJwLCjbSM9QziDc3MzNMNrRgCAr2CU5NLM7PM2JgZ6AMOEg0NDJMYj27hrnFiNFHiIG94Us4APiqDXo="),  # noqa: E501
+    ("season-roulette",     "eJwLCjbSM9QziDc3MzNMNrRgCAr2CU5NLM7PM2LgBABl1Qcp"),
+    ("guest-ofc2000alex",   "eJwLCjbSM9QziDc3MzNMNrRgCAr2CU5NLM7PM2JgZqAMNBgwMDMees3oNJNBjbOB2eGXNgDX9Ax3"),  # noqa: E501
 ])
 
 BANNABLE_PRESETS = SPOILER_LOG_DEFAULT
